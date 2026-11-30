@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "recommend": {
     "minRating": 4,
     "minCount": 20
@@ -7,7 +7,7 @@
   "games": {
     "hero": {
       "rating": 4.71,
-      "count": 431,
+      "count": 433,
       "recommended": true,
       "stores": {
         "appStore": {
@@ -18,7 +18,7 @@
         "googlePlay": {
           "id": "com.yjsgames.dotknight",
           "rating": 4.73,
-          "count": 389
+          "count": 391
         }
       }
     },
@@ -57,6 +57,60 @@
       }
     },
     "claw": {
+      "rating": null,
+      "count": 0,
+      "recommended": false,
+      "stores": {
+        "appStore": null,
+        "googlePlay": null
+      }
+    },
+    "crossing": {
+      "rating": null,
+      "count": 0,
+      "recommended": false,
+      "stores": {
+        "appStore": null,
+        "googlePlay": null
+      }
+    },
+    "coloring": {
+      "rating": null,
+      "count": 0,
+      "recommended": false,
+      "stores": {
+        "appStore": null,
+        "googlePlay": null
+      }
+    },
+    "domino": {
+      "rating": null,
+      "count": 0,
+      "recommended": false,
+      "stores": {
+        "appStore": null,
+        "googlePlay": null
+      }
+    },
+    "gwangbu": {
+      "rating": null,
+      "count": 0,
+      "recommended": false,
+      "stores": {
+        "appStore": null,
+        "googlePlay": null
+      }
+    },
+    "hangook": {
+      "rating": null,
+      "count": 0,
+      "recommended": false,
+      "stores": {
+        "appStore": null,
+        "googlePlay": null
+      }
+    },
+    "mana": {
       "rating": null,
       "count": 0,
       "recommended": false,
