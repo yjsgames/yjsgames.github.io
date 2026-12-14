@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-14",
   "recommend": {
     "minRating": 4,
     "minCount": 20
@@ -7,7 +7,7 @@
   "games": {
     "hero": {
       "rating": 4.71,
-      "count": 433,
+      "count": 434,
       "recommended": true,
       "stores": {
         "appStore": {
@@ -18,7 +18,7 @@
         "googlePlay": {
           "id": "com.yjsgames.dotknight",
           "rating": 4.73,
-          "count": 391
+          "count": 392
         }
       }
     },
@@ -84,11 +84,15 @@
       }
     },
     "domino": {
-      "rating": null,
-      "count": 0,
+      "rating": 5,
+      "count": 1,
       "recommended": false,
       "stores": {
-        "appStore": null,
+        "appStore": {
+          "id": "6830942657",
+          "rating": 5,
+          "count": 1
+        },
         "googlePlay": null
       }
     },
